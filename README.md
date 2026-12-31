@@ -72,7 +72,7 @@ Soy **Daniel Rozo**, desarrollador web y consultor en marketing digital. Desde 2
 
 ---
 
-## 🚀 Proyectos destacados
+## 🚀 Repositorios públicos
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
@@ -87,7 +87,7 @@ Soy **Daniel Rozo**, desarrollador web y consultor en marketing digital. Desde 2
 | [**audiomixer**](https://github.com/danielrozocom/audiomixer) | Mezclador de audio en el navegador. | JavaScript |
 | [**shlink-toolkit**](https://github.com/danielrozocom/shlink-toolkit) | Toolkit para Shlink (acortador de URLs). | JavaScript |
 
-> Ver todos mis repositorios en [github.com/danielrozocom?tab=repositories](https://github.com/danielrozocom?tab=repositories).
+> Lista completa de mis repositorios públicos en [github.com/danielrozocom?tab=repositories](https://github.com/danielrozocom?tab=repositories).
 
 ---
 
