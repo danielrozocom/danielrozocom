@@ -62,9 +62,9 @@ Soy **Daniel Rozo**, desarrollador web y consultor en marketing digital. Desde 2
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=danielrozocom&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true)
+![GitHub Stats](https://ghrs.vercel.app/api?username=danielrozocom&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=danielrozocom&layout=compact&theme=transparent&hide_border=true)
+![Top Languages](https://ghrs.vercel.app/api/top-langs/?username=danielrozocom&layout=compact&theme=transparent&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=danielrozocom&theme=transparent&hide_border=true)
 
