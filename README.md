@@ -5,7 +5,6 @@
 
 ### Desarrollador Web & Consultor en Marketing Digital · Bogotá, Colombia 🇨🇴
 
-[![Website](https://img.shields.io/badge/danielrozo.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://danielrozo.com)
 [![GitHub followers](https://img.shields.io/github/followers/danielrozocom?style=for-the-badge&logo=github&label=Seguidores)](https://github.com/danielrozocom?tab=followers)
 [![GitHub stars](https://img.shields.io/github/stars/danielrozocom?style=for-the-badge&logo=github&label=Stars)](https://github.com/danielrozocom?tab=stars)
 
@@ -112,7 +111,7 @@ Soy **Daniel Rozo**, desarrollador web y consultor en marketing digital. Desde 2
 
 ### ¿Tienes un proyecto en mente? Hablemos.
 
-[![Trabajemos juntos](https://img.shields.io/badge/Trabajemos_juntos-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://danielrozo.com/trabajemos-juntos)
+[![Trabajemos juntos](https://img.shields.io/badge/Trabajemos_juntos-000000?style=for-the-badge)](https://danielrozo.com/trabajemos-juntos)
 
 <sub>Hecho con ❤️ desde Bogotá · <a href="https://danielrozo.com">danielrozo.com</a></sub>
 
