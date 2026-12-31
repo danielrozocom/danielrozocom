@@ -94,16 +94,8 @@ Soy **Daniel Rozo**, desarrollador web y consultor en marketing digital. Desde 2
 ## 🌐 Sitio web & contacto
 
 - 🌐 **Portafolio:** [danielrozo.com](https://danielrozo.com)
-- 📧 **Email:** [hola@danielrozo.com](mailto:hola@danielrozo.com)
+- 📧 **Email:** [contacto@danielrozo.com](mailto:contacto@danielrozo.com)
 - 💼 **Trabajemos juntos:** [danielrozo.com/trabajemos-juntos](https://danielrozo.com/trabajemos-juntos)
-
----
-
-## 📈 Actualmente
-
-- 🏗️ Construyendo herramientas reutilizables (kits) para clientes: `booking-kit`, `redirect-kit`, `davipay-kit`.
-- 📝 Escribiendo guías prácticas sobre sitios web, tiendas online y presencia digital en el [blog](https://danielrozo.com/blog).
-- 🎓 Manteniendo y ampliando mi formación (41 certificaciones y contando).
 
 ---
 
